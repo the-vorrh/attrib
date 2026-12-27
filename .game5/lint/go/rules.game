@@ -1,0 +1,9 @@
+# every go rule game has but three. the two about a number or a place with no
+# name are off, since here nearly all of them are how many words a verb was
+# given.
+all
+bare-number off
+bare-index off
+# five tests are of hooks/commit-msg, a shell script, and a header can only
+# name go. until it can name a file, each rests on an exception.
+many-exceptions off

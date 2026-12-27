@@ -1,0 +1,3 @@
+gitConfig INTEGER_DECREMENT: 10*time.Second) => 9*time.Second) :: the limit's length: git config answers in milliseconds, and no test waits to tell nine seconds from ten
+gitConfig INTEGER_INCREMENT: 10*time.Second) => 11*time.Second) :: as above
+gitConfig BRANCH_IF: if err != nil { return "" } => if err != nil { _ = 0 } :: git writes nothing to stdout when config fails, so the trimmed output is "" either way

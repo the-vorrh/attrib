@@ -1,0 +1,448 @@
+# The README banner: a letter in the moss of the vorrh, sealed in wax.
+# .firehouse/firehouse.yaml names it, and firehouse build draws it. The
+# models are in voxels/, a cube to a cell.
+#
+# Places are metres: x east, y north, z up. Colour, light and framing are
+# chosen by eye.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: attrib banner
+  setting: space
+  light: none
+  film: {width: 2000, height: 800, rays: 4, wide: 52, exposure: 1}
+  cameras:
+    hero: {title: "a sealed letter in the moss", location: {at: [0, -58, 3.4]}, orientation: {look_at: [0.000, 41.682, 11.375]}}
+  world:
+    unit: 1
+    materials:
+      leaf: {colour: {srgb_linear: [0.1, 0.3, 0.2]}, source: eye}
+      ground: {colour: {srgb_linear: [0.1, 0.3, 0.2]}, source: eye}
+      paper: {colour: {srgb_linear: [0.9, 0.8, 0.7]}, glow: {srgb_linear: [0.270, 0.200, 0.140]}, source: eye}
+      wax: {colour: {srgb_linear: [0.5, 0.03, 0.08]}, glow: {srgb_linear: [0.075, 0.004, 0.012]}, source: eye}
+      cap: {colour: {srgb_linear: [0.7, 0.2, 0.05]}, glow: {srgb_linear: [0.050, 0.022, 0.012]}, source: eye}
+      moon: {colour: {srgb_linear: [0.8, 0.8, 0.8]}, glow: {srgb_linear: [0.34, 0.28, 0.22]}, source: eye}
+      star: {glow: {srgb_linear: [0.95, 0.85, 1.0]}, source: eye}
+    voxels:
+      letter: {file: voxels/letter.vox, at: [8.560, -13.126, 6.770], size: {value: 0.10800, unit: m}, turn: {value: 14, unit: deg}, material: paper, mesh: true, mesh-smoothing: 0.75, source: eye}
+      seal: {file: voxels/seal.vox, at: [8.492, -13.398, 6.662], size: {value: 0.10800, unit: m}, turn: {value: 14, unit: deg}, material: wax, mesh: true, mesh-smoothing: 0.75, source: eye}
+      moss: {file: voxels/moss.vox, at: [0.000, -14.000, 0.000], size: {value: 0.26000, unit: m}, turn: {value: 0, unit: deg}, material: ground, mesh: true, mesh-smoothing: 1, source: eye}
+      moon: {file: voxels/moon-near.vox, at: [112.666, 268.254, 63.408], size: {value: 0.28571, unit: m}, turn: {value: 0, unit: deg}, material: moon, mesh: true, mesh-smoothing: 1, source: eye}
+      toadstool-01: {file: voxels/toadstool-0.vox, at: [-1.853, -17.816, 2.237], size: {value: 0.05600, unit: m}, turn: {value: 42, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-02: {file: voxels/toadstool-2.vox, at: [0.215, -18.817, 1.624], size: {value: 0.03374, unit: m}, turn: {value: 246, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-03: {file: voxels/toadstool-3.vox, at: [1.613, -20.262, 1.586], size: {value: 0.03559, unit: m}, turn: {value: 16, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-04: {file: voxels/toadstool-2.vox, at: [-3.484, -18.258, 1.630], size: {value: 0.03833, unit: m}, turn: {value: 299, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-05: {file: voxels/toadstool-2.vox, at: [-0.053, -16.378, 2.119], size: {value: 0.02916, unit: m}, turn: {value: 268, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-06: {file: voxels/toadstool-3.vox, at: [-2.104, -19.888, 1.194], size: {value: 0.02533, unit: m}, turn: {value: 341, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-07: {file: voxels/toadstool-1.vox, at: [-1.290, -22.629, 1.028], size: {value: 0.02681, unit: m}, turn: {value: 9, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-08: {file: voxels/toadstool-0.vox, at: [16.973, -17.816, 2.683], size: {value: 0.06400, unit: m}, turn: {value: 351, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-09: {file: voxels/toadstool-1.vox, at: [18.793, -16.527, 2.344], size: {value: 0.04274, unit: m}, turn: {value: 329, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-10: {file: voxels/toadstool-2.vox, at: [15.786, -19.444, 1.968], size: {value: 0.03074, unit: m}, turn: {value: 340, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-11: {file: voxels/toadstool-1.vox, at: [17.451, -15.431, 2.575], size: {value: 0.05498, unit: m}, turn: {value: 146, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-12: {file: voxels/toadstool-1.vox, at: [19.023, -17.857, 2.377], size: {value: 0.05229, unit: m}, turn: {value: 152, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-13: {file: voxels/toadstool-2.vox, at: [17.625, -19.801, 2.402], size: {value: 0.05301, unit: m}, turn: {value: 218, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-14: {file: voxels/toadstool-3.vox, at: [16.551, -20.139, 1.868], size: {value: 0.02948, unit: m}, turn: {value: 258, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-15: {file: voxels/toadstool-2.vox, at: [20.299, -15.276, 2.401], size: {value: 0.04204, unit: m}, turn: {value: 219, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-16: {file: voxels/toadstool-0.vox, at: [-14.266, -18.821, 1.494], size: {value: 0.05000, unit: m}, turn: {value: 108, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-17: {file: voxels/toadstool-3.vox, at: [-15.388, -18.063, 0.862], size: {value: 0.02850, unit: m}, turn: {value: 220, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-18: {file: voxels/toadstool-3.vox, at: [-15.579, -17.618, 0.722], size: {value: 0.02377, unit: m}, turn: {value: 239, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-19: {file: voxels/toadstool-3.vox, at: [-13.760, -17.254, 1.285], size: {value: 0.04339, unit: m}, turn: {value: 66, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-20: {file: voxels/toadstool-1.vox, at: [-9.597, -17.715, 0.926], size: {value: 0.02521, unit: m}, turn: {value: 131, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-21: {file: voxels/toadstool-3.vox, at: [-12.043, -17.933, 1.200], size: {value: 0.03387, unit: m}, turn: {value: 214, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-22: {file: voxels/toadstool-2.vox, at: [-15.624, -18.689, 1.056], size: {value: 0.03577, unit: m}, turn: {value: 216, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-23: {file: voxels/toadstool-2.vox, at: [-12.802, -19.096, 1.427], size: {value: 0.04341, unit: m}, turn: {value: 125, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-24: {file: voxels/toadstool-1.vox, at: [-12.906, -20.837, 1.077], size: {value: 0.03379, unit: m}, turn: {value: 12, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-25: {file: voxels/toadstool-0.vox, at: [-9.228, -14.802, 0.938], size: {value: 0.03800, unit: m}, turn: {value: 70, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-26: {file: voxels/toadstool-2.vox, at: [-8.631, -16.431, 0.704], size: {value: 0.02356, unit: m}, turn: {value: 130, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-27: {file: voxels/toadstool-3.vox, at: [-12.505, -12.637, 0.630], size: {value: 0.01732, unit: m}, turn: {value: 24, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-28: {file: voxels/toadstool-3.vox, at: [-6.997, -16.626, 0.730], size: {value: 0.02091, unit: m}, turn: {value: 126, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-29: {file: voxels/toadstool-3.vox, at: [-9.930, -13.365, 0.883], size: {value: 0.02859, unit: m}, turn: {value: 301, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-30: {file: voxels/toadstool-2.vox, at: [-11.608, -12.997, 0.862], size: {value: 0.02632, unit: m}, turn: {value: 233, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-31: {file: voxels/toadstool-2.vox, at: [-9.827, -11.753, 1.046], size: {value: 0.03233, unit: m}, turn: {value: 53, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-32: {file: voxels/toadstool-2.vox, at: [-7.602, -15.315, 0.649], size: {value: 0.02056, unit: m}, turn: {value: 82, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-33: {file: voxels/toadstool-0.vox, at: [4.207, -20.328, 1.750], size: {value: 0.03400, unit: m}, turn: {value: 151, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-34: {file: voxels/toadstool-1.vox, at: [2.501, -19.680, 1.665], size: {value: 0.02956, unit: m}, turn: {value: 88, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-35: {file: voxels/toadstool-3.vox, at: [4.914, -23.412, 1.349], size: {value: 0.02917, unit: m}, turn: {value: 198, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-36: {file: voxels/toadstool-2.vox, at: [6.111, -20.002, 1.668], size: {value: 0.02375, unit: m}, turn: {value: 355, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-37: {file: voxels/toadstool-3.vox, at: [1.439, -22.566, 1.277], size: {value: 0.03032, unit: m}, turn: {value: 144, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-38: {file: voxels/toadstool-2.vox, at: [3.893, -23.623, 1.040], size: {value: 0.01626, unit: m}, turn: {value: 302, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-39: {file: voxels/toadstool-2.vox, at: [5.995, -20.675, 1.445], size: {value: 0.01689, unit: m}, turn: {value: 165, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-40: {file: voxels/toadstool-0.vox, at: [11.008, -20.830, 2.041], size: {value: 0.03600, unit: m}, turn: {value: 24, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-41: {file: voxels/toadstool-3.vox, at: [13.142, -17.008, 2.092], size: {value: 0.02925, unit: m}, turn: {value: 289, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-42: {file: voxels/toadstool-3.vox, at: [10.321, -18.218, 2.125], size: {value: 0.02461, unit: m}, turn: {value: 283, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-43: {file: voxels/toadstool-2.vox, at: [12.205, -20.566, 1.942], size: {value: 0.02643, unit: m}, turn: {value: 94, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-44: {file: voxels/toadstool-3.vox, at: [10.094, -21.301, 1.813], size: {value: 0.03129, unit: m}, turn: {value: 79, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-45: {file: voxels/toadstool-2.vox, at: [8.660, -18.035, 1.629], size: {value: 0.01690, unit: m}, turn: {value: 268, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-46: {file: voxels/toadstool-3.vox, at: [13.014, -20.205, 1.880], size: {value: 0.02140, unit: m}, turn: {value: 222, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-47: {file: voxels/toadstool-0.vox, at: [-15.534, -22.839, 1.687], size: {value: 0.06600, unit: m}, turn: {value: 9, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-48: {file: voxels/toadstool-2.vox, at: [-14.144, -25.069, 1.528], size: {value: 0.05282, unit: m}, turn: {value: 3, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-49: {file: voxels/toadstool-1.vox, at: [-14.223, -21.718, 1.424], size: {value: 0.04904, unit: m}, turn: {value: 54, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-50: {file: voxels/toadstool-2.vox, at: [-16.591, -21.616, 1.307], size: {value: 0.04549, unit: m}, turn: {value: 256, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-51: {file: voxels/toadstool-0.vox, at: [16.622, -22.337, 2.460], size: {value: 0.06000, unit: m}, turn: {value: 315, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-52: {file: voxels/toadstool-1.vox, at: [15.945, -23.637, 1.776], size: {value: 0.03089, unit: m}, turn: {value: 3, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-53: {file: voxels/toadstool-0.vox, at: [-4.916, -21.835, 1.375], size: {value: 0.04600, unit: m}, turn: {value: 346, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-54: {file: voxels/toadstool-3.vox, at: [-7.785, -22.855, 1.179], size: {value: 0.03274, unit: m}, turn: {value: 302, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-55: {file: voxels/toadstool-2.vox, at: [-5.179, -25.346, 0.967], size: {value: 0.03735, unit: m}, turn: {value: 146, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-56: {file: voxels/toadstool-1.vox, at: [-6.622, -23.564, 0.921], size: {value: 0.02402, unit: m}, turn: {value: 308, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-57: {file: voxels/toadstool-3.vox, at: [-7.053, -23.067, 1.261], size: {value: 0.03673, unit: m}, turn: {value: 100, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-58: {file: voxels/toadstool-2.vox, at: [-5.199, -23.305, 1.132], size: {value: 0.03579, unit: m}, turn: {value: 357, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-59: {file: voxels/toadstool-2.vox, at: [-2.950, -20.895, 1.169], size: {value: 0.02803, unit: m}, turn: {value: 252, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-60: {file: voxels/toadstool-0.vox, at: [-9.035, -25.351, 1.017], size: {value: 0.03400, unit: m}, turn: {value: 3, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-61: {file: voxels/toadstool-3.vox, at: [-7.186, -24.517, 0.898], size: {value: 0.02423, unit: m}, turn: {value: 136, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-62: {file: voxels/toadstool-2.vox, at: [-8.693, -26.159, 0.656], size: {value: 0.01833, unit: m}, turn: {value: 163, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-63: {file: voxels/toadstool-1.vox, at: [-10.632, -24.900, 0.667], size: {value: 0.02085, unit: m}, turn: {value: 312, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-64: {file: voxels/toadstool-1.vox, at: [-11.086, -21.738, 0.690], size: {value: 0.01855, unit: m}, turn: {value: 162, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-65: {file: voxels/toadstool-3.vox, at: [-11.517, -25.469, 0.921], size: {value: 0.02951, unit: m}, turn: {value: 259, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-66: {file: voxels/toadstool-3.vox, at: [-6.140, -26.578, 0.712], size: {value: 0.02593, unit: m}, turn: {value: 241, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-67: {file: voxels/toadstool-0.vox, at: [0.644, -24.848, 1.176], size: {value: 0.03800, unit: m}, turn: {value: 104, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-68: {file: voxels/toadstool-3.vox, at: [1.935, -27.923, 0.720], size: {value: 0.02441, unit: m}, turn: {value: 279, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-69: {file: voxels/toadstool-3.vox, at: [2.453, -29.478, 0.778], size: {value: 0.02777, unit: m}, turn: {value: 233, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-70: {file: voxels/toadstool-2.vox, at: [0.022, -23.609, 0.928], size: {value: 0.02214, unit: m}, turn: {value: 67, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-71: {file: voxels/toadstool-1.vox, at: [1.944, -24.919, 1.040], size: {value: 0.02814, unit: m}, turn: {value: 264, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-72: {file: voxels/toadstool-2.vox, at: [-2.269, -22.652, 1.158], size: {value: 0.03331, unit: m}, turn: {value: 103, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-73: {file: voxels/toadstool-0.vox, at: [6.555, -25.853, 1.343], size: {value: 0.03200, unit: m}, turn: {value: 21, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-74: {file: voxels/toadstool-2.vox, at: [11.727, -21.255, 1.836], size: {value: 0.02640, unit: m}, turn: {value: 178, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-75: {file: voxels/toadstool-2.vox, at: [7.758, -26.043, 0.978], size: {value: 0.01631, unit: m}, turn: {value: 282, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-76: {file: voxels/toadstool-3.vox, at: [3.980, -26.028, 1.002], size: {value: 0.02329, unit: m}, turn: {value: 67, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-77: {file: voxels/toadstool-1.vox, at: [9.238, -24.756, 1.115], size: {value: 0.01764, unit: m}, turn: {value: 166, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-78: {file: voxels/toadstool-3.vox, at: [9.426, -28.275, 1.148], size: {value: 0.02772, unit: m}, turn: {value: 63, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-79: {file: voxels/toadstool-2.vox, at: [6.601, -27.303, 0.907], size: {value: 0.01851, unit: m}, turn: {value: 9, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-80: {file: voxels/toadstool-2.vox, at: [7.168, -28.533, 0.883], size: {value: 0.02184, unit: m}, turn: {value: 249, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-81: {file: voxels/toadstool-0.vox, at: [12.232, -24.848, 1.645], size: {value: 0.04000, unit: m}, turn: {value: 31, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-82: {file: voxels/toadstool-3.vox, at: [12.142, -24.044, 1.341], size: {value: 0.02002, unit: m}, turn: {value: 79, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-83: {file: voxels/toadstool-2.vox, at: [13.618, -20.767, 1.815], size: {value: 0.02199, unit: m}, turn: {value: 259, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-84: {file: voxels/toadstool-3.vox, at: [13.354, -25.663, 1.179], size: {value: 0.02582, unit: m}, turn: {value: 99, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      toadstool-85: {file: voxels/toadstool-2.vox, at: [10.980, -24.404, 1.531], size: {value: 0.03113, unit: m}, turn: {value: 199, unit: deg}, material: cap, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-000: {file: voxels/tree-2.vox, at: [-65.317, 66.541, -0.456], size: {value: 0.04395, unit: m}, turn: {value: 306, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-001: {file: voxels/tree-3.vox, at: [-63.107, 66.584, -0.725], size: {value: 0.04079, unit: m}, turn: {value: 132, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-002: {file: voxels/tree-4.vox, at: [-61.010, 66.670, -1.261], size: {value: 0.02359, unit: m}, turn: {value: 320, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-003: {file: voxels/tree-5.vox, at: [-58.886, 66.525, -0.356], size: {value: 0.05498, unit: m}, turn: {value: 228, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-004: {file: voxels/tree-0.vox, at: [-56.934, 66.639, -1.069], size: {value: 0.02921, unit: m}, turn: {value: 275, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-005: {file: voxels/tree-1.vox, at: [-54.334, 66.695, -1.418], size: {value: 0.02774, unit: m}, turn: {value: 59, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-006: {file: voxels/tree-5.vox, at: [-52.782, 66.650, -1.135], size: {value: 0.03501, unit: m}, turn: {value: 343, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-007: {file: voxels/tree-0.vox, at: [-50.151, 66.680, -1.323], size: {value: 0.02403, unit: m}, turn: {value: 341, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-008: {file: voxels/tree-1.vox, at: [-47.920, 66.616, -0.923], size: {value: 0.04043, unit: m}, turn: {value: 103, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-009: {file: voxels/tree-0.vox, at: [-46.056, 66.515, -0.291], size: {value: 0.04507, unit: m}, turn: {value: 268, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-010: {file: voxels/tree-1.vox, at: [-43.506, 66.536, -0.425], size: {value: 0.05321, unit: m}, turn: {value: 204, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-011: {file: voxels/tree-5.vox, at: [-41.477, 66.521, -0.328], size: {value: 0.05568, unit: m}, turn: {value: 259, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-012: {file: voxels/tree-4.vox, at: [-39.232, 66.524, -0.347], size: {value: 0.04100, unit: m}, turn: {value: 137, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-013: {file: voxels/tree-4.vox, at: [-36.918, 66.652, -1.149], size: {value: 0.02574, unit: m}, turn: {value: 145, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-014: {file: voxels/tree-2.vox, at: [-35.087, 66.491, -0.140], size: {value: 0.05075, unit: m}, turn: {value: 94, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-015: {file: voxels/tree-0.vox, at: [-32.856, 66.575, -0.669], size: {value: 0.03737, unit: m}, turn: {value: 183, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-016: {file: voxels/tree-1.vox, at: [-30.563, 66.513, -0.280], size: {value: 0.05692, unit: m}, turn: {value: 87, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-017: {file: voxels/tree-1.vox, at: [-28.218, 66.667, -1.242], size: {value: 0.03225, unit: m}, turn: {value: 102, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-018: {file: voxels/tree-2.vox, at: [-25.888, 66.684, -1.350], size: {value: 0.02473, unit: m}, turn: {value: 322, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-019: {file: voxels/tree-2.vox, at: [-23.361, 66.631, -1.018], size: {value: 0.03188, unit: m}, turn: {value: 169, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-020: {file: voxels/tree-5.vox, at: [-20.971, 66.619, -0.944], size: {value: 0.03989, unit: m}, turn: {value: 174, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-021: {file: voxels/tree-2.vox, at: [-18.725, 66.622, -0.960], size: {value: 0.03311, unit: m}, turn: {value: 148, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-022: {file: voxels/tree-4.vox, at: [-16.909, 66.369, 0.618], size: {value: 0.05938, unit: m}, turn: {value: 103, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-023: {file: voxels/tree-1.vox, at: [-14.574, 66.438, 0.188], size: {value: 0.06892, unit: m}, turn: {value: 149, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-024: {file: voxels/tree-3.vox, at: [-12.723, 66.250, 1.366], size: {value: 0.08888, unit: m}, turn: {value: 10, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-025: {file: voxels/tree-0.vox, at: [-10.572, 66.295, 1.081], size: {value: 0.07309, unit: m}, turn: {value: 351, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-026: {file: voxels/tree-4.vox, at: [-8.263, 66.189, 1.746], size: {value: 0.08087, unit: m}, turn: {value: 232, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-027: {file: voxels/tree-2.vox, at: [-6.588, 66.260, 1.302], size: {value: 0.08175, unit: m}, turn: {value: 77, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-028: {file: voxels/tree-1.vox, at: [-4.641, 66.209, 1.620], size: {value: 0.10564, unit: m}, turn: {value: 118, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-029: {file: voxels/tree-1.vox, at: [-2.130, 65.847, 3.880], size: {value: 0.16359, unit: m}, turn: {value: 234, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-030: {file: voxels/tree-0.vox, at: [0.370, 65.876, 3.702], size: {value: 0.12658, unit: m}, turn: {value: 331, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-031: {file: voxels/tree-3.vox, at: [1.976, 65.843, 3.910], size: {value: 0.14735, unit: m}, turn: {value: 55, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-032: {file: voxels/tree-1.vox, at: [4.005, 65.463, 6.284], size: {value: 0.22523, unit: m}, turn: {value: 128, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-033: {file: voxels/tree-4.vox, at: [6.565, 65.708, 4.750], size: {value: 0.13809, unit: m}, turn: {value: 334, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-034: {file: voxels/tree-2.vox, at: [9.131, 65.389, 6.743], size: {value: 0.19877, unit: m}, turn: {value: 159, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-035: {file: voxels/tree-1.vox, at: [10.787, 65.269, 7.496], size: {value: 0.25632, unit: m}, turn: {value: 21, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-036: {file: voxels/tree-1.vox, at: [12.844, 65.317, 7.193], size: {value: 0.24854, unit: m}, turn: {value: 68, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-037: {file: voxels/tree-1.vox, at: [15.105, 65.025, 9.019], size: {value: 0.29536, unit: m}, turn: {value: 172, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-038: {file: voxels/tree-5.vox, at: [17.338, 65.158, 8.186], size: {value: 0.27400, unit: m}, turn: {value: 306, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-039: {file: voxels/tree-5.vox, at: [19.723, 65.396, 6.700], size: {value: 0.23589, unit: m}, turn: {value: 166, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-040: {file: voxels/tree-5.vox, at: [21.567, 65.187, 8.009], size: {value: 0.26946, unit: m}, turn: {value: 34, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-041: {file: voxels/tree-4.vox, at: [23.480, 65.327, 7.135], size: {value: 0.18352, unit: m}, turn: {value: 19, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-042: {file: voxels/tree-5.vox, at: [25.764, 65.389, 6.743], size: {value: 0.23701, unit: m}, turn: {value: 121, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-043: {file: voxels/tree-0.vox, at: [27.368, 65.388, 6.750], size: {value: 0.18879, unit: m}, turn: {value: 226, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-044: {file: voxels/tree-5.vox, at: [29.204, 65.416, 6.576], size: {value: 0.23272, unit: m}, turn: {value: 260, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-045: {file: voxels/tree-1.vox, at: [31.365, 65.004, 9.153], size: {value: 0.29881, unit: m}, turn: {value: 56, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-046: {file: voxels/tree-0.vox, at: [34.050, 65.575, 5.580], size: {value: 0.16490, unit: m}, turn: {value: 51, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-047: {file: voxels/tree-1.vox, at: [36.232, 65.604, 5.399], size: {value: 0.20255, unit: m}, turn: {value: 357, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-048: {file: voxels/tree-0.vox, at: [38.058, 65.752, 4.478], size: {value: 0.14241, unit: m}, turn: {value: 34, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-049: {file: voxels/tree-5.vox, at: [39.681, 65.845, 3.893], size: {value: 0.16392, unit: m}, turn: {value: 44, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-050: {file: voxels/tree-1.vox, at: [42.012, 65.566, 5.637], size: {value: 0.20863, unit: m}, turn: {value: 53, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-051: {file: voxels/tree-1.vox, at: [44.422, 65.972, 3.099], size: {value: 0.14357, unit: m}, turn: {value: 239, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-052: {file: voxels/tree-1.vox, at: [46.952, 65.752, 4.475], size: {value: 0.17885, unit: m}, turn: {value: 179, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-053: {file: voxels/tree-2.vox, at: [49.553, 65.854, 3.840], size: {value: 0.13635, unit: m}, turn: {value: 195, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-054: {file: voxels/tree-0.vox, at: [52.187, 65.316, 7.202], size: {value: 0.19799, unit: m}, turn: {value: 213, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-055: {file: voxels/tree-2.vox, at: [54.186, 65.399, 6.683], size: {value: 0.19747, unit: m}, turn: {value: 138, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-056: {file: voxels/tree-1.vox, at: [56.495, 65.807, 4.132], size: {value: 0.17005, unit: m}, turn: {value: 52, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-057: {file: voxels/tree-1.vox, at: [58.964, 65.482, 6.164], size: {value: 0.22216, unit: m}, turn: {value: 323, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-058: {file: voxels/tree-5.vox, at: [61.248, 65.514, 5.964], size: {value: 0.21703, unit: m}, turn: {value: 19, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-059: {file: voxels/tree-3.vox, at: [63.155, 65.481, 6.172], size: {value: 0.19936, unit: m}, turn: {value: 134, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-060: {file: voxels/tree-3.vox, at: [-54.782, 46.530, -0.786], size: {value: 0.03941, unit: m}, turn: {value: 236, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-061: {file: voxels/tree-2.vox, at: [-52.886, 46.457, -0.331], size: {value: 0.04664, unit: m}, turn: {value: 167, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-062: {file: voxels/tree-2.vox, at: [-50.278, 46.512, -0.670], size: {value: 0.03935, unit: m}, turn: {value: 291, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-063: {file: voxels/tree-2.vox, at: [-47.692, 46.432, -0.175], size: {value: 0.04999, unit: m}, turn: {value: 319, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-064: {file: voxels/tree-3.vox, at: [-45.777, 46.591, -1.165], size: {value: 0.03070, unit: m}, turn: {value: 255, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-065: {file: voxels/tree-2.vox, at: [-44.034, 46.537, -0.830], size: {value: 0.03592, unit: m}, turn: {value: 116, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-066: {file: voxels/tree-2.vox, at: [-41.410, 46.561, -0.978], size: {value: 0.03272, unit: m}, turn: {value: 201, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-067: {file: voxels/tree-0.vox, at: [-39.063, 46.528, -0.771], size: {value: 0.03529, unit: m}, turn: {value: 343, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-068: {file: voxels/tree-0.vox, at: [-37.465, 46.459, -0.343], size: {value: 0.04402, unit: m}, turn: {value: 46, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-069: {file: voxels/tree-4.vox, at: [-35.118, 46.489, -0.529], size: {value: 0.03755, unit: m}, turn: {value: 263, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-070: {file: voxels/tree-3.vox, at: [-33.472, 46.557, -0.955], size: {value: 0.03553, unit: m}, turn: {value: 60, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-071: {file: voxels/tree-4.vox, at: [-30.936, 46.442, -0.238], size: {value: 0.04308, unit: m}, turn: {value: 25, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-072: {file: voxels/tree-0.vox, at: [-28.637, 46.438, -0.210], size: {value: 0.04673, unit: m}, turn: {value: 310, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-073: {file: voxels/tree-2.vox, at: [-26.636, 46.448, -0.272], size: {value: 0.04791, unit: m}, turn: {value: 194, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-074: {file: voxels/tree-4.vox, at: [-24.176, 46.532, -0.801], size: {value: 0.03236, unit: m}, turn: {value: 333, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-075: {file: voxels/tree-1.vox, at: [-22.091, 46.524, -0.745], size: {value: 0.04499, unit: m}, turn: {value: 77, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-076: {file: voxels/tree-5.vox, at: [-20.309, 46.546, -0.885], size: {value: 0.04141, unit: m}, turn: {value: 121, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-077: {file: voxels/tree-1.vox, at: [-18.224, 46.494, -0.558], size: {value: 0.04979, unit: m}, turn: {value: 53, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-078: {file: voxels/tree-4.vox, at: [-15.862, 46.478, -0.460], size: {value: 0.03886, unit: m}, turn: {value: 333, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-079: {file: voxels/tree-5.vox, at: [-13.814, 46.393, 0.074], size: {value: 0.06599, unit: m}, turn: {value: 206, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-080: {file: voxels/tree-0.vox, at: [-11.981, 46.446, -0.261], size: {value: 0.04570, unit: m}, turn: {value: 318, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-081: {file: voxels/tree-1.vox, at: [-9.668, 46.240, 1.027], size: {value: 0.09043, unit: m}, turn: {value: 232, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-082: {file: voxels/tree-3.vox, at: [-7.269, 46.327, 0.486], size: {value: 0.06863, unit: m}, turn: {value: 329, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-083: {file: voxels/tree-3.vox, at: [-4.710, 46.086, 1.987], size: {value: 0.10314, unit: m}, turn: {value: 88, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-084: {file: voxels/tree-4.vox, at: [-2.352, 45.874, 3.314], size: {value: 0.11074, unit: m}, turn: {value: 83, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-085: {file: voxels/tree-0.vox, at: [0.101, 45.606, 4.987], size: {value: 0.15280, unit: m}, turn: {value: 260, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-086: {file: voxels/tree-2.vox, at: [2.242, 45.531, 5.455], size: {value: 0.17107, unit: m}, turn: {value: 26, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-087: {file: voxels/tree-3.vox, at: [3.842, 45.546, 5.366], size: {value: 0.18083, unit: m}, turn: {value: 205, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-088: {file: voxels/tree-4.vox, at: [5.764, 45.647, 4.731], size: {value: 0.13774, unit: m}, turn: {value: 145, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-089: {file: voxels/tree-4.vox, at: [7.780, 45.741, 4.148], size: {value: 0.12662, unit: m}, turn: {value: 168, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-090: {file: voxels/tree-1.vox, at: [9.854, 45.591, 5.081], size: {value: 0.19437, unit: m}, turn: {value: 227, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-091: {file: voxels/tree-4.vox, at: [11.563, 45.445, 5.993], size: {value: 0.16177, unit: m}, turn: {value: 333, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-092: {file: voxels/tree-4.vox, at: [13.566, 45.385, 6.373], size: {value: 0.16901, unit: m}, turn: {value: 10, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-093: {file: voxels/tree-3.vox, at: [15.872, 45.554, 5.316], size: {value: 0.17967, unit: m}, turn: {value: 128, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-094: {file: voxels/tree-1.vox, at: [18.082, 45.214, 7.441], size: {value: 0.25489, unit: m}, turn: {value: 28, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-095: {file: voxels/tree-1.vox, at: [20.583, 45.316, 6.805], size: {value: 0.23858, unit: m}, turn: {value: 289, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-096: {file: voxels/tree-0.vox, at: [22.634, 45.596, 5.052], size: {value: 0.15412, unit: m}, turn: {value: 308, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-097: {file: voxels/tree-5.vox, at: [25.123, 45.274, 7.067], size: {value: 0.24531, unit: m}, turn: {value: 20, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-098: {file: voxels/tree-1.vox, at: [26.765, 45.517, 5.543], size: {value: 0.20624, unit: m}, turn: {value: 304, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-099: {file: voxels/tree-1.vox, at: [29.070, 45.750, 4.087], size: {value: 0.16890, unit: m}, turn: {value: 96, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-100: {file: voxels/tree-4.vox, at: [31.027, 46.015, 2.436], size: {value: 0.09401, unit: m}, turn: {value: 112, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-101: {file: voxels/tree-2.vox, at: [33.304, 45.789, 3.843], size: {value: 0.13641, unit: m}, turn: {value: 209, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-102: {file: voxels/tree-5.vox, at: [35.948, 45.910, 3.086], size: {value: 0.14323, unit: m}, turn: {value: 78, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-103: {file: voxels/tree-2.vox, at: [37.988, 45.634, 4.814], size: {value: 0.15728, unit: m}, turn: {value: 3, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-104: {file: voxels/tree-0.vox, at: [40.133, 46.118, 1.787], size: {value: 0.08749, unit: m}, turn: {value: 244, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-105: {file: voxels/tree-5.vox, at: [42.702, 45.625, 4.869], size: {value: 0.18895, unit: m}, turn: {value: 260, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-106: {file: voxels/tree-5.vox, at: [44.253, 45.761, 4.020], size: {value: 0.16717, unit: m}, turn: {value: 172, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-107: {file: voxels/tree-1.vox, at: [46.237, 45.880, 3.275], size: {value: 0.14808, unit: m}, turn: {value: 111, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-108: {file: voxels/tree-0.vox, at: [47.796, 45.421, 6.147], size: {value: 0.17648, unit: m}, turn: {value: 272, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-109: {file: voxels/tree-3.vox, at: [50.108, 45.543, 5.386], size: {value: 0.18129, unit: m}, turn: {value: 178, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-110: {file: voxels/tree-5.vox, at: [52.348, 45.547, 5.360], size: {value: 0.20155, unit: m}, turn: {value: 24, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-111: {file: voxels/tree-5.vox, at: [54.150, 45.669, 4.595], size: {value: 0.18193, unit: m}, turn: {value: 75, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-112: {file: voxels/tree-1.vox, at: [-45.301, 28.398, -0.319], size: {value: 0.05593, unit: m}, turn: {value: 347, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-113: {file: voxels/tree-0.vox, at: [-42.967, 28.350, -0.018], size: {value: 0.05065, unit: m}, turn: {value: 47, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-114: {file: voxels/tree-4.vox, at: [-40.415, 28.353, -0.041], size: {value: 0.04684, unit: m}, turn: {value: 66, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-115: {file: voxels/tree-2.vox, at: [-38.503, 28.474, -0.792], size: {value: 0.03673, unit: m}, turn: {value: 182, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-116: {file: voxels/tree-0.vox, at: [-36.057, 28.456, -0.686], size: {value: 0.03703, unit: m}, turn: {value: 1, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-117: {file: voxels/tree-2.vox, at: [-33.450, 28.382, -0.222], size: {value: 0.04899, unit: m}, turn: {value: 146, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-118: {file: voxels/tree-1.vox, at: [-30.988, 28.473, -0.787], size: {value: 0.04393, unit: m}, turn: {value: 321, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-119: {file: voxels/tree-4.vox, at: [-29.004, 28.357, -0.065], size: {value: 0.04638, unit: m}, turn: {value: 247, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-120: {file: voxels/tree-4.vox, at: [-26.783, 28.428, -0.509], size: {value: 0.03792, unit: m}, turn: {value: 87, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-121: {file: voxels/tree-2.vox, at: [-24.635, 28.350, -0.019], size: {value: 0.05335, unit: m}, turn: {value: 185, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-122: {file: voxels/tree-2.vox, at: [-22.140, 28.366, -0.117], size: {value: 0.05124, unit: m}, turn: {value: 57, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-123: {file: voxels/tree-4.vox, at: [-19.707, 28.432, -0.531], size: {value: 0.03750, unit: m}, turn: {value: 206, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-124: {file: voxels/tree-4.vox, at: [-17.106, 28.358, -0.070], size: {value: 0.04629, unit: m}, turn: {value: 45, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-125: {file: voxels/tree-3.vox, at: [-14.748, 28.450, -0.646], size: {value: 0.04261, unit: m}, turn: {value: 204, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-126: {file: voxels/tree-5.vox, at: [-13.039, 28.428, -0.508], size: {value: 0.05108, unit: m}, turn: {value: 240, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-127: {file: voxels/tree-3.vox, at: [-10.603, 28.391, -0.276], size: {value: 0.05113, unit: m}, turn: {value: 117, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-128: {file: voxels/tree-3.vox, at: [-8.375, 28.290, 0.357], size: {value: 0.06569, unit: m}, turn: {value: 311, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-129: {file: voxels/tree-1.vox, at: [-5.696, 28.073, 1.710], size: {value: 0.10795, unit: m}, turn: {value: 87, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-130: {file: voxels/tree-1.vox, at: [-3.772, 28.098, 1.552], size: {value: 0.10390, unit: m}, turn: {value: 75, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-131: {file: voxels/tree-2.vox, at: [-2.202, 27.832, 3.214], size: {value: 0.12289, unit: m}, turn: {value: 192, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-132: {file: voxels/tree-5.vox, at: [0.200, 27.821, 3.289], size: {value: 0.14843, unit: m}, turn: {value: 184, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-133: {file: voxels/tree-1.vox, at: [1.761, 27.749, 3.736], size: {value: 0.15989, unit: m}, turn: {value: 241, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-134: {file: voxels/tree-3.vox, at: [3.355, 27.539, 5.050], size: {value: 0.17355, unit: m}, turn: {value: 201, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-135: {file: voxels/tree-1.vox, at: [5.673, 27.808, 3.366], size: {value: 0.15041, unit: m}, turn: {value: 276, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-136: {file: voxels/tree-1.vox, at: [7.532, 27.448, 5.616], size: {value: 0.20810, unit: m}, turn: {value: 236, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-137: {file: voxels/tree-4.vox, at: [9.306, 27.544, 5.015], size: {value: 0.14315, unit: m}, turn: {value: 178, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-138: {file: voxels/tree-2.vox, at: [11.502, 27.433, 5.710], size: {value: 0.17655, unit: m}, turn: {value: 223, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-139: {file: voxels/tree-0.vox, at: [13.545, 27.602, 4.655], size: {value: 0.14602, unit: m}, turn: {value: 268, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-140: {file: voxels/tree-3.vox, at: [16.110, 27.359, 6.175], size: {value: 0.19943, unit: m}, turn: {value: 242, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-141: {file: voxels/tree-0.vox, at: [17.720, 27.651, 4.346], size: {value: 0.13972, unit: m}, turn: {value: 162, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-142: {file: voxels/tree-3.vox, at: [19.939, 27.724, 3.894], size: {value: 0.14700, unit: m}, turn: {value: 280, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-143: {file: voxels/tree-0.vox, at: [21.979, 27.677, 4.184], size: {value: 0.13641, unit: m}, turn: {value: 287, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-144: {file: voxels/tree-4.vox, at: [24.171, 27.847, 3.123], size: {value: 0.10711, unit: m}, turn: {value: 126, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-145: {file: voxels/tree-0.vox, at: [26.094, 27.882, 2.906], size: {value: 0.11033, unit: m}, turn: {value: 52, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-146: {file: voxels/tree-5.vox, at: [28.442, 27.892, 2.844], size: {value: 0.13702, unit: m}, turn: {value: 39, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-147: {file: voxels/tree-4.vox, at: [30.641, 27.995, 2.198], size: {value: 0.08948, unit: m}, turn: {value: 186, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-148: {file: voxels/tree-1.vox, at: [32.376, 27.952, 2.470], size: {value: 0.12744, unit: m}, turn: {value: 103, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-149: {file: voxels/tree-2.vox, at: [34.833, 27.744, 3.768], size: {value: 0.13479, unit: m}, turn: {value: 53, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-150: {file: voxels/tree-1.vox, at: [37.150, 27.771, 3.601], size: {value: 0.15644, unit: m}, turn: {value: 181, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-151: {file: voxels/tree-0.vox, at: [39.804, 27.868, 2.994], size: {value: 0.11213, unit: m}, turn: {value: 266, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-152: {file: voxels/tree-2.vox, at: [41.972, 27.588, 4.742], size: {value: 0.15575, unit: m}, turn: {value: 83, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-153: {file: voxels/tree-2.vox, at: [44.547, 27.775, 3.575], size: {value: 0.13064, unit: m}, turn: {value: 321, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-154: {file: voxels/tree-0.vox, at: [-37.926, 14.293, 0.058], size: {value: 0.05221, unit: m}, turn: {value: 177, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-155: {file: voxels/tree-3.vox, at: [-36.390, 14.397, -0.594], size: {value: 0.04383, unit: m}, turn: {value: 305, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-156: {file: voxels/tree-0.vox, at: [-34.641, 14.386, -0.523], size: {value: 0.04034, unit: m}, turn: {value: 179, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-157: {file: voxels/tree-1.vox, at: [-32.049, 14.403, -0.633], size: {value: 0.04788, unit: m}, turn: {value: 58, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-158: {file: voxels/tree-0.vox, at: [-30.392, 14.328, -0.165], size: {value: 0.04765, unit: m}, turn: {value: 273, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-159: {file: voxels/tree-0.vox, at: [-27.874, 14.316, -0.087], size: {value: 0.04925, unit: m}, turn: {value: 23, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-160: {file: voxels/tree-1.vox, at: [-26.320, 14.307, -0.031], size: {value: 0.06330, unit: m}, turn: {value: 350, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-161: {file: voxels/tree-3.vox, at: [-24.482, 14.287, 0.093], size: {value: 0.05962, unit: m}, turn: {value: 295, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-162: {file: voxels/tree-4.vox, at: [-22.643, 14.284, 0.111], size: {value: 0.04973, unit: m}, turn: {value: 52, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-163: {file: voxels/tree-3.vox, at: [-20.561, 14.322, -0.126], size: {value: 0.05458, unit: m}, turn: {value: 42, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-164: {file: voxels/tree-0.vox, at: [-18.692, 14.401, -0.620], size: {value: 0.03836, unit: m}, turn: {value: 249, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-165: {file: voxels/tree-5.vox, at: [-16.270, 14.360, -0.364], size: {value: 0.05477, unit: m}, turn: {value: 262, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-166: {file: voxels/tree-4.vox, at: [-13.706, 14.304, -0.009], size: {value: 0.04744, unit: m}, turn: {value: 245, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-167: {file: voxels/tree-3.vox, at: [-11.593, 14.321, -0.118], size: {value: 0.05475, unit: m}, turn: {value: 197, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-168: {file: voxels/tree-2.vox, at: [-9.189, 14.243, 0.366], size: {value: 0.06163, unit: m}, turn: {value: 13, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-169: {file: voxels/tree-1.vox, at: [-7.596, 14.224, 0.490], size: {value: 0.07667, unit: m}, turn: {value: 238, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-170: {file: voxels/tree-4.vox, at: [-5.483, 14.095, 1.293], size: {value: 0.07225, unit: m}, turn: {value: 194, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-171: {file: voxels/tree-5.vox, at: [-3.539, 14.127, 1.097], size: {value: 0.09222, unit: m}, turn: {value: 23, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-172: {file: voxels/tree-5.vox, at: [-1.903, 13.863, 2.744], size: {value: 0.13446, unit: m}, turn: {value: 61, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-173: {file: voxels/tree-3.vox, at: [0.380, 13.938, 2.277], size: {value: 0.10982, unit: m}, turn: {value: 52, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-174: {file: voxels/tree-0.vox, at: [2.932, 13.774, 3.298], size: {value: 0.11833, unit: m}, turn: {value: 4, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-175: {file: voxels/tree-0.vox, at: [5.276, 13.594, 4.428], size: {value: 0.14139, unit: m}, turn: {value: 342, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-176: {file: voxels/tree-2.vox, at: [7.750, 13.725, 3.606], size: {value: 0.13130, unit: m}, turn: {value: 211, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-177: {file: voxels/tree-5.vox, at: [9.899, 13.692, 3.813], size: {value: 0.16187, unit: m}, turn: {value: 10, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-178: {file: voxels/tree-4.vox, at: [11.718, 13.692, 3.813], size: {value: 0.12025, unit: m}, turn: {value: 90, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-179: {file: voxels/tree-4.vox, at: [13.690, 13.602, 4.375], size: {value: 0.13096, unit: m}, turn: {value: 346, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-180: {file: voxels/tree-3.vox, at: [15.250, 13.742, 3.500], size: {value: 0.13793, unit: m}, turn: {value: 203, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-181: {file: voxels/tree-5.vox, at: [17.500, 13.592, 4.441], size: {value: 0.17797, unit: m}, turn: {value: 306, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-182: {file: voxels/tree-2.vox, at: [20.007, 13.678, 3.900], size: {value: 0.13763, unit: m}, turn: {value: 51, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-183: {file: voxels/tree-0.vox, at: [22.121, 13.769, 3.330], size: {value: 0.11897, unit: m}, turn: {value: 351, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-184: {file: voxels/tree-2.vox, at: [24.046, 13.826, 2.977], size: {value: 0.11778, unit: m}, turn: {value: 321, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-185: {file: voxels/tree-4.vox, at: [25.920, 13.797, 3.158], size: {value: 0.10777, unit: m}, turn: {value: 193, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-186: {file: voxels/tree-0.vox, at: [28.567, 13.762, 3.377], size: {value: 0.11993, unit: m}, turn: {value: 211, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-187: {file: voxels/tree-2.vox, at: [30.102, 13.843, 2.868], size: {value: 0.11544, unit: m}, turn: {value: 51, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-188: {file: voxels/tree-1.vox, at: [31.651, 13.917, 2.407], size: {value: 0.12582, unit: m}, turn: {value: 229, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-189: {file: voxels/tree-4.vox, at: [33.330, 13.605, 4.357], size: {value: 0.13061, unit: m}, turn: {value: 279, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-190: {file: voxels/tree-0.vox, at: [35.343, 13.656, 4.035], size: {value: 0.13337, unit: m}, turn: {value: 200, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+      fir-191: {file: voxels/tree-4.vox, at: [37.127, 13.752, 3.438], size: {value: 0.11311, unit: m}, turn: {value: 301, unit: deg}, material: leaf, mesh: true, mesh-smoothing: 0.75, source: eye}
+    spheres:
+      star-001: {material: star, middle: [480.2, 1085.9, 126.1], radius: 0.55, source: eye}
+      star-003: {material: star, middle: [358.8, 1095.5, 6.2], radius: 1.03, source: eye}
+      star-004: {material: star, middle: [382.9, 1079.8, 201.4], radius: 1.20, source: eye}
+      star-005: {material: star, middle: [139.7, 1081.6, 179.4], radius: 0.57, source: eye}
+      star-007: {material: star, middle: [237.8, 1094.6, 16.5], radius: 0.56, source: eye}
+      star-008: {material: star, middle: [-215.2, 1072.3, 295.5], radius: 0.56, source: eye}
+      star-010: {material: star, middle: [-45.7, 1093.1, 36.1], radius: 0.64, source: eye}
+      star-011: {material: star, middle: [177.8, 1082.0, 174.3], radius: 0.72, source: eye}
+      star-012: {material: star, middle: [-91.3, 1089.0, 87.4], radius: 0.62, source: eye}
+      star-014: {material: star, middle: [314.1, 1094.0, 23.7], radius: 0.57, source: eye}
+      star-015: {material: star, middle: [344.0, 1075.6, 254.5], radius: 0.56, source: eye}
+      star-016: {material: star, middle: [402.0, 1081.8, 176.7], radius: 0.66, source: eye}
+      star-020: {material: star, middle: [364.1, 1095.3, 7.9], radius: 0.56, source: eye}
+      star-022: {material: star, middle: [-326.8, 1075.5, 255.3], radius: 0.60, source: eye}
+      star-024: {material: star, middle: [499.8, 1071.6, 304.5], radius: 0.80, source: eye}
+      star-026: {material: star, middle: [111.0, 1090.1, 72.7], radius: 0.70, source: eye}
+      star-027: {material: star, middle: [186.9, 1094.8, 14.5], radius: 0.55, source: eye}
+      star-028: {material: star, middle: [288.4, 1094.9, 12.7], radius: 0.59, source: eye}
+      star-029: {material: star, middle: [142.4, 1075.7, 253.5], radius: 0.55, source: eye}
+      star-030: {material: star, middle: [193.7, 1089.9, 75.7], radius: 0.85, source: eye}
+      star-031: {material: star, middle: [458.7, 1087.1, 110.1], radius: 0.58, source: eye}
+      star-032: {material: star, middle: [-315.5, 1074.8, 264.3], radius: 0.66, source: eye}
+      star-033: {material: star, middle: [487.3, 1086.7, 115.4], radius: 0.70, source: eye}
+      star-034: {material: star, middle: [485.2, 1084.0, 149.7], radius: 0.70, source: eye}
+      star-037: {material: star, middle: [362.9, 1085.4, 131.5], radius: 0.78, source: eye}
+      star-038: {material: star, middle: [556.4, 1076.4, 244.0], radius: 0.81, source: eye}
+      star-039: {material: star, middle: [143.1, 1086.4, 119.9], radius: 0.55, source: eye}
+      star-041: {material: star, middle: [380.0, 1093.8, 26.3], radius: 0.56, source: eye}
+      star-042: {material: star, middle: [-28.0, 1073.9, 275.0], radius: 0.61, source: eye}
+      star-043: {material: star, middle: [-327.3, 1077.1, 235.7], radius: 0.59, source: eye}
+      star-044: {material: star, middle: [487.4, 1079.9, 201.2], radius: 1.19, source: eye}
+      star-046: {material: star, middle: [233.8, 1080.7, 190.6], radius: 0.55, source: eye}
+      star-047: {material: star, middle: [353.7, 1092.5, 42.5], radius: 1.35, source: eye}
+      star-048: {material: star, middle: [309.1, 1077.5, 230.6], radius: 0.55, source: eye}
+      star-049: {material: star, middle: [2.2, 1076.2, 247.3], radius: 0.62, source: eye}
+      star-051: {material: star, middle: [109.7, 1092.8, 39.4], radius: 0.61, source: eye}
+      star-052: {material: star, middle: [44.7, 1083.0, 161.3], radius: 0.56, source: eye}
+      star-053: {material: star, middle: [355.8, 1087.1, 110.6], radius: 1.43, source: eye}
+      star-054: {material: star, middle: [119.6, 1076.7, 240.2], radius: 0.67, source: eye}
+      star-055: {material: star, middle: [186.8, 1085.4, 131.2], radius: 0.56, source: eye}
+      star-057: {material: star, middle: [-63.5, 1083.2, 159.3], radius: 0.55, source: eye}
+      star-058: {material: star, middle: [84.6, 1084.3, 146.1], radius: 0.96, source: eye}
+      star-059: {material: star, middle: [-0.7, 1089.5, 81.2], radius: 0.55, source: eye}
+      star-060: {material: star, middle: [-63.0, 1085.0, 136.8], radius: 0.78, source: eye}
+      star-064: {material: star, middle: [466.7, 1088.6, 91.3], radius: 1.08, source: eye}
+      star-065: {material: star, middle: [428.2, 1093.8, 26.5], radius: 0.84, source: eye}
+      star-066: {material: star, middle: [264.3, 1092.9, 38.6], radius: 0.56, source: eye}
+      star-068: {material: star, middle: [186.8, 1090.6, 66.9], radius: 1.00, source: eye}
+      star-069: {material: star, middle: [554.9, 1074.3, 270.2], radius: 1.05, source: eye}
+      star-070: {material: star, middle: [479.0, 1075.4, 256.7], radius: 0.55, source: eye}
+      star-071: {material: star, middle: [-33.3, 1093.2, 34.2], radius: 1.27, source: eye}
+      star-072: {material: star, middle: [203.2, 1093.0, 36.4], radius: 0.74, source: eye}
+      star-074: {material: star, middle: [63.4, 1084.2, 147.0], radius: 0.83, source: eye}
+      star-075: {material: star, middle: [427.2, 1075.2, 259.4], radius: 0.55, source: eye}
+      star-076: {material: star, middle: [221.5, 1085.2, 134.0], radius: 0.93, source: eye}
+      star-077: {material: star, middle: [217.5, 1087.3, 108.4], radius: 0.55, source: eye}
+      star-078: {material: star, middle: [256.1, 1074.2, 271.4], radius: 1.28, source: eye}
+      star-080: {material: star, middle: [319.8, 1095.0, 12.0], radius: 0.55, source: eye}
+      star-082: {material: star, middle: [292.0, 1089.2, 84.5], radius: 0.55, source: eye}
+      star-083: {material: star, middle: [352.9, 1085.2, 134.7], radius: 0.77, source: eye}
+      star-085: {material: star, middle: [416.4, 1091.5, 55.7], radius: 1.18, source: eye}
+      star-086: {material: star, middle: [242.6, 1073.7, 278.0], radius: 0.55, source: eye}
+      star-088: {material: star, middle: [542.2, 1073.4, 281.8], radius: 0.58, source: eye}
+      star-089: {material: star, middle: [159.0, 1093.2, 33.7], radius: 0.68, source: eye}
+      star-090: {material: star, middle: [426.9, 1081.6, 179.3], radius: 0.69, source: eye}
+      star-091: {material: star, middle: [491.3, 1094.2, 22.1], radius: 0.65, source: eye}
+      star-092: {material: star, middle: [225.5, 1090.5, 68.4], radius: 0.55, source: eye}
+      star-093: {material: star, middle: [-41.3, 1090.5, 68.2], radius: 0.55, source: eye}
+      star-095: {material: star, middle: [429.9, 1080.1, 197.9], radius: 0.55, source: eye}
+      star-096: {material: star, middle: [-373.8, 1073.9, 276.1], radius: 0.56, source: eye}
+      star-097: {material: star, middle: [420.1, 1087.1, 110.0], radius: 0.63, source: eye}
+      star-098: {material: star, middle: [-152.6, 1072.7, 290.2], radius: 1.31, source: eye}
+      star-100: {material: star, middle: [-539.8, 1077.8, 227.1], radius: 0.55, source: eye}
+      star-101: {material: star, middle: [249.4, 1077.0, 237.0], radius: 1.19, source: eye}
+      star-102: {material: star, middle: [118.4, 1082.7, 165.5], radius: 0.55, source: eye}
+      star-103: {material: star, middle: [314.0, 1090.1, 73.5], radius: 0.94, source: eye}
+      star-104: {material: star, middle: [268.4, 1088.8, 89.4], radius: 0.58, source: eye}
+      star-105: {material: star, middle: [20.5, 1083.4, 156.9], radius: 0.55, source: eye}
+      star-107: {material: star, middle: [408.8, 1071.7, 302.5], radius: 0.55, source: eye}
+      star-108: {material: star, middle: [-85.1, 1087.8, 101.8], radius: 0.83, source: eye}
+      star-109: {material: star, middle: [-331.8, 1077.1, 235.1], radius: 0.55, source: eye}
+      star-112: {material: star, middle: [190.0, 1087.9, 100.5], radius: 0.76, source: eye}
+      star-115: {material: star, middle: [-373.3, 1072.0, 299.5], radius: 0.67, source: eye}
+      star-116: {material: star, middle: [189.0, 1091.5, 55.8], radius: 0.74, source: eye}
+      star-117: {material: star, middle: [-40.8, 1088.0, 99.5], radius: 0.55, source: eye}
+      star-118: {material: star, middle: [367.7, 1072.6, 291.6], radius: 0.59, source: eye}
+      star-119: {material: star, middle: [299.5, 1072.4, 294.0], radius: 0.81, source: eye}
+      star-120: {material: star, middle: [46.5, 1075.3, 257.9], radius: 0.82, source: eye}
+      star-121: {material: star, middle: [227.4, 1073.7, 277.6], radius: 0.56, source: eye}
+      star-122: {material: star, middle: [389.8, 1070.6, 316.7], radius: 1.42, source: eye}
+      star-123: {material: star, middle: [20.4, 1071.7, 303.2], radius: 0.55, source: eye}
+      star-124: {material: star, middle: [-139.8, 1077.0, 237.4], radius: 0.62, source: eye}
+      star-126: {material: star, middle: [189.1, 1074.5, 267.5], radius: 0.55, source: eye}
+      star-127: {material: star, middle: [339.1, 1079.5, 205.4], radius: 0.82, source: eye}
+      star-128: {material: star, middle: [-22.5, 1078.1, 222.5], radius: 0.56, source: eye}
+      star-129: {material: star, middle: [54.0, 1074.7, 265.9], radius: 0.56, source: eye}
+      star-132: {material: star, middle: [173.3, 1086.3, 120.5], radius: 0.55, source: eye}
+      star-135: {material: star, middle: [-489.7, 1077.8, 227.0], radius: 1.21, source: eye}
+      star-138: {material: star, middle: [456.0, 1092.0, 49.9], radius: 0.66, source: eye}
+      star-139: {material: star, middle: [245.0, 1081.8, 176.8], radius: 0.55, source: eye}
+      star-140: {material: star, middle: [211.6, 1093.9, 25.5], radius: 0.55, source: eye}
+      star-141: {material: star, middle: [143.3, 1076.5, 242.7], radius: 1.29, source: eye}
+      star-142: {material: star, middle: [57.0, 1083.5, 155.0], radius: 0.58, source: eye}
+      star-144: {material: star, middle: [114.9, 1083.6, 154.0], radius: 0.67, source: eye}
+      star-146: {material: star, middle: [359.4, 1076.9, 238.0], radius: 1.34, source: eye}
+      star-147: {material: star, middle: [495.7, 1092.9, 38.5], radius: 0.74, source: eye}
+      star-148: {material: star, middle: [298.4, 1073.2, 284.7], radius: 0.84, source: eye}
+      star-149: {material: star, middle: [504.4, 1086.5, 118.5], radius: 0.57, source: eye}
+    wisps:
+      m0: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-31.8, 8.5, 0.4], radius: 2.8, thick: 0.045, seed: 40, scale: 2.5, amount: 0.8, source: eye}
+      m1: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-30.6, 8.4, 0.6], radius: 3.5, thick: 0.045, seed: 41, scale: 2.5, amount: 0.8, source: eye}
+      m2: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-27.4, 8.4, 1.2], radius: 3.6, thick: 0.045, seed: 42, scale: 2.5, amount: 0.8, source: eye}
+      m3: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-25.5, 8.4, 1.1], radius: 3.3, thick: 0.045, seed: 43, scale: 2.5, amount: 0.8, source: eye}
+      m4: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-22.2, 8.4, 1.1], radius: 3.8, thick: 0.045, seed: 44, scale: 2.5, amount: 0.8, source: eye}
+      m5: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-18.4, 8.4, 0.7], radius: 3.2, thick: 0.045, seed: 45, scale: 2.5, amount: 0.8, source: eye}
+      m6: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-17.8, 8.4, 0.4], radius: 3.2, thick: 0.045, seed: 46, scale: 2.5, amount: 0.8, source: eye}
+      m7: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-13.6, 8.4, 1.0], radius: 3.7, thick: 0.045, seed: 47, scale: 2.5, amount: 0.8, source: eye}
+      m8: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-11.6, 8.4, 1.2], radius: 3.7, thick: 0.045, seed: 48, scale: 2.5, amount: 0.8, source: eye}
+      m9: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-10.4, 8.4, 0.5], radius: 3.1, thick: 0.045, seed: 49, scale: 2.5, amount: 0.8, source: eye}
+      m10: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-6.6, 8.4, 0.4], radius: 2.5, thick: 0.045, seed: 50, scale: 2.5, amount: 0.8, source: eye}
+      m11: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-4.9, 8.5, 0.4], radius: 3.5, thick: 0.045, seed: 51, scale: 2.5, amount: 0.8, source: eye}
+      m12: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [-1.7, 8.4, 0.6], radius: 2.9, thick: 0.045, seed: 52, scale: 2.5, amount: 0.8, source: eye}
+      m13: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [2.0, 8.4, 0.7], radius: 2.2, thick: 0.045, seed: 53, scale: 2.5, amount: 0.8, source: eye}
+      m14: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [4.3, 8.4, 1.2], radius: 2.3, thick: 0.045, seed: 54, scale: 2.5, amount: 0.8, source: eye}
+      m15: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [5.7, 8.4, 0.6], radius: 3.0, thick: 0.045, seed: 55, scale: 2.5, amount: 0.8, source: eye}
+      m16: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [10.0, 8.4, 1.2], radius: 2.6, thick: 0.045, seed: 56, scale: 2.5, amount: 0.8, source: eye}
+      m17: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [11.4, 8.4, 0.6], radius: 2.7, thick: 0.045, seed: 57, scale: 2.5, amount: 0.8, source: eye}
+      m18: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [15.6, 8.4, 0.6], radius: 3.0, thick: 0.045, seed: 58, scale: 2.5, amount: 0.8, source: eye}
+      m19: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [18.2, 8.4, 1.1], radius: 3.1, thick: 0.045, seed: 59, scale: 2.5, amount: 0.8, source: eye}
+      m20: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [18.7, 8.4, 1.1], radius: 2.7, thick: 0.045, seed: 60, scale: 2.5, amount: 0.8, source: eye}
+      m21: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [22.8, 8.4, 0.7], radius: 2.6, thick: 0.045, seed: 61, scale: 2.5, amount: 0.8, source: eye}
+      m22: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [24.8, 8.4, 0.4], radius: 2.2, thick: 0.045, seed: 62, scale: 2.5, amount: 0.8, source: eye}
+      m23: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [26.5, 8.4, 1.3], radius: 2.5, thick: 0.045, seed: 63, scale: 2.5, amount: 0.8, source: eye}
+      m24: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [30.3, 8.4, 0.7], radius: 2.4, thick: 0.045, seed: 64, scale: 2.5, amount: 0.8, source: eye}
+      m25: {colour: {srgb_linear: [0.50, 0.50, 0.86]}, middle: [33.3, 8.4, 0.7], radius: 2.5, thick: 0.045, seed: 65, scale: 2.5, amount: 0.8, source: eye}
+    suns:
+      # the soft one is behind us and to the left, so that the seal is carved
+      # by it; the other is the moon's, on the edges of things
+      soft: {toward: [-0.75, -0.85, 0.80], colour: {srgb_linear: [1.35, 1.12, 1.50]}, source: eye}
+      moonlight: {toward: [0.45, 0.50, 0.80], colour: {srgb_linear: [0.9, 1.7, 2.0]}, source: eye}
+    sky: {horizon: {srgb_linear: [0.125, 0.045, 0.23]}, zenith: {srgb_linear: [0.010, 0.010, 0.065]}, ground: {srgb_linear: [0.115, 0.045, 0.23]}, source: eye}

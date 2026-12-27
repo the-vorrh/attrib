@@ -1,0 +1,73 @@
+#!/bin/sh
+# commit-msg: sign an agent's commit with attrib, from its session.
+#
+# install as .git/hooks/commit-msg. a person's commit has no session id,
+# and is left alone before anything else is looked for, so a person can
+# commit where attrib is not installed. Claude Code names its session in
+# CLAUDE_CODE_SESSION_ID and Codex in CODEX_THREAD_ID; either is an agent.
+[ -n "$CLAUDE_CODE_SESSION_ID" ] || [ -n "$CODEX_THREAD_ID" ] || exit 0
+
+# the attrib to sign with is the one the repository names, so what is on
+# the PATH does not matter to it:
+#
+#	git config attrib.bin /full/path/to/attrib
+#
+# with none named, it is the first attrib on the PATH. the PATH is shared
+# with others, so nothing here asks anyone to change what is on it.
+#
+# attrib.bin must be a full path. a relative one would run whatever the
+# repository holds there. when attrib.bin is the trouble, the refusal
+# says which config file sets it, since a global one reaches every
+# repository.
+found=$(git config --get attrib.bin 2>/dev/null)
+from="attrib.bin names"
+where=$(git config --show-origin --get attrib.bin 2>/dev/null | cut -f1)
+if [ -n "$found" ]; then
+	case $found in
+	/*) ;;
+	*)
+		echo "commit-msg: attrib.bin is $found, which is not a full" >&2
+		echo "path. name attrib-road's from /: git config" >&2
+		echo "attrib.bin /full/path/to/attrib." >&2
+		echo "$where sets it." >&2
+		exit 1
+		;;
+	esac
+else
+	found=$(command -v attrib 2>/dev/null)
+	from="first on the PATH is"
+	where=""
+fi
+
+# an agent that cannot sign does not commit, and is told how to.
+if [ -z "$found" ]; then
+	echo "commit-msg: attrib is not on the PATH, so this agent commit" >&2
+	echo "cannot be signed. build it with game build in a clone of" >&2
+	echo "the-vorrh/roots/attrib-road.git, then name it for this" >&2
+	echo "repository: git config attrib.bin /path/to/attrib." >&2
+	echo "--no-verify is the deliberate way past." >&2
+	exit 1
+fi
+if [ ! -x "$found" ]; then
+	echo "commit-msg: the attrib $from $found, which is not a" >&2
+	echo "program that runs. name attrib-road's: git config" >&2
+	echo "attrib.bin /path/to/attrib.${where:+ $where sets it.}" >&2
+	exit 1
+fi
+
+# this attrib answers --age with its own name ("attrib 03fb227, ..."
+# built by game, "attrib, built by go ..." not). another program called
+# attrib, such as an old link to cassowary's attrib.py, does not. this
+# does not stop a program made to pass.
+case $("$found" --age 2>/dev/null) in
+"attrib "* | "attrib,"*) ;;
+*)
+	echo "commit-msg: the attrib $from $found," >&2
+	echo "and it is not attrib-road's: it does not answer --age." >&2
+	echo "name attrib-road's for this repository: git config" >&2
+	echo "attrib.bin /path/to/attrib. leave the other where it is;" >&2
+	echo "it may be someone else's.${where:+ $where sets attrib.bin.}" >&2
+	exit 1
+	;;
+esac
+exec "$found" hook "$1"

@@ -1,0 +1,12 @@
+# attrib's branding. firehouse build makes it, and firehouse guide says how.
+# the letter and the words are ours; the last picture is the vorrh's.
+house: the-vorrh
+name: attrib
+tagline:
+  - an agent's commits, signed
+  - by the session that made them.
+tags: [go, git, provenance, agents]
+scene: doc/assets/banner.yaml
+camera: hero
+lettering: doc/assets/banner.svg
+banner: doc/assets/banner.png

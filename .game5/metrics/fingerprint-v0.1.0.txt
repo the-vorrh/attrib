@@ -1,0 +1,10 @@
+fingerprint 2
+commit 710f906267fb88dfadfe28df654bb2130f754093
+tree 0afa51859938c62c61974555f1aaa9aca5b0ce71
+dirty false
+package cmd/attrib code 702 tests 2016 statements 206 covered 203 coverage 98.5 declared 74 packages-passed 1
+total code 702 tests 2016 statements 206 covered 203 coverage 98.5 declared 74 packages-passed 1 packages 1
+sha256 85a2518c4e5e908091a6364a9bd9fa73d9e4d26363db42395b365b78dbdde747
+
+unhashed
+timing cmd/attrib (cached)

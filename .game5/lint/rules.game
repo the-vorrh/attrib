@@ -1,0 +1,15 @@
+width 80
+tab 2
+rows 25
+comments
+print
+exclaim
+shout
+words hyperscaler enterprise-grade blazing-fast load-bearing
+paragraph 4
+
+# the pictures are marked with html comments, as firehouse marks them.
+allow README.md exclaim
+
+# firehouse's six lines take the readme past the 25.
+allow README.md rows
